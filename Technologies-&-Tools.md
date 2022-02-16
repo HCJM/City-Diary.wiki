@@ -26,6 +26,7 @@
 #### DEPLOYMENT
 
 > #### Expo Go
+> _version 44.0.2_
 > - Expo is an open-source platform for making universal native apps for Android, iOS, and the web with JavaScript and React.
 
 <!-- 
